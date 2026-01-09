@@ -1,0 +1,12 @@
+trigger:
+- main
+
+pool:
+  vmImage: ubuntu-latest
+
+steps:
+- script: |
+    echo "Pipeline started"
+    echo "Running from VS Code"
+    date
+  displayName: 'First Pipeline'
